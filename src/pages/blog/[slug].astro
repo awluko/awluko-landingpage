@@ -22,6 +22,7 @@ const { Content } = await post.render();
           year: 'numeric',
           month: 'long',
           day: 'numeric',
+          timeZone: 'UTC',
         })}
       </time>
       <h1 class="text-3xl font-bold mt-2 text-neutral-100">{post.data.title}</h1>
